@@ -1,3 +1,8 @@
+from fastapi import Response
+
+@app.get("/favicon.ico", include_in_schema=False)
+def favicon():
+    return Response(status_code=204)
 from fastapi import FastAPI
 
 app = FastAPI()
