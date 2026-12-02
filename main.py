@@ -1,12 +1,10 @@
-from fastapi import FastAPI, Response
+from fastapi import FastAPI
 
 app = FastAPI()
 
-
 @app.get("/")
-def read_root():
-    return {"status": "ok"}
-
+def inicio():
+    return {"mensaje": "API activa"}
 
 @app.get("/favicon.ico", include_in_schema=False)
 def favicon():
